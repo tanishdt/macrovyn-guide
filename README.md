@@ -37,9 +37,9 @@ This repository is documentation only. It contains this README and screenshots f
 | [Retail and SIP flows](https://macrovyn.tanish.digital/india/capital-inflow/retail) | Explore retail and SIP indicators. SIP contributions are gross collections, not net mutual-fund subscriptions. |
 | [India MacroVyn companion site](https://india.macrovyn.tanish.digital/) | Open the separate India-focused site, including [Indian bonds](https://india.macrovyn.tanish.digital/p/indian-bonds.html) and [economic data](https://india.macrovyn.tanish.digital/p/indian-economic-data.html). |
 
-![Navigation on the India dashboard from Nifty and rupee rates through India Bonds, REITs, gilt ETFs, InvITs, and Mutual Funds](screenshots/india-dashboard-navigation.jpg)
+![India dashboard showing the navigation and populated Nifty sector and financial index tables](screenshots/india-markets-dashboard.jpg)
 
-*Live [India Economic Dashboard](https://macrovyn.tanish.digital/india), captured on 12 December 2026. This crop shows the navigation, not the dashboard’s mixed-date quote cards.*
+*Live [India Economic Dashboard](https://macrovyn.tanish.digital/india), captured on 12 December 2026. This view shows sector and financial index tables. Quotes are snapshots and can change; the Forex and reserves panels are not shown.*
 
 ## Mutual Funds Analyser
 
@@ -47,9 +47,9 @@ Open [Mutual Funds Radar](https://macrovyn.tanish.digital/india/mutual-funds). C
 
 These are period-specific estimates based on changes in reported holdings. A positive change does not by itself establish a purchase or fresh capital inflow. Check stock splits, mergers, identifier changes, pricing, and the comparison period before interpreting large movements. Do not compare these stock-level estimates directly with [AMFI industry subscription and redemption totals](https://www.amfiindia.com/).
 
-![Mutual Funds Radar stock search, year filter, timeframe selector, and links to the sector and stock views](screenshots/mutual-fund-controls.jpg)
+![Mutual Funds Radar showing stock search, monthly filters, navigation, and populated portfolio activity cards](screenshots/mutual-funds-radar.jpg)
 
-*Live controls captured on 12 December 2026. “Latest” means the latest month in the displayed dataset, not a real-time feed. The crop omits derived figures and rankings.*
+*Live dashboard captured on 12 December 2026 with October 2026 selected. The figures are the dashboard’s holdings-change estimates, not verified gross trades or official AMFI flows. Corporate actions can affect month-to-month comparisons.*
 
 ## Indian IPOs: IPrOspecta
 
@@ -57,7 +57,7 @@ These are period-specific estimates based on changes in reported holdings. A pos
 2. Open the [report library](https://ipo.tanish.digital/reports/) and search by company. Read the offer terms and the underlying prospectus before comparing valuation or risk.
 3. Use the [IPO tools](https://ipo.tanish.digital/tools), [IPO calculator](https://ipo.tanish.digital/tools/calculator), or [grey-market premium calculator](https://ipo.tanish.digital/tools/gmp-calculator) for scenario arithmetic. GMP is unofficial and is not a listing-price forecast.
 
-![Atomberg IPO offer-parameters table showing a ₹120–127 price band, 11–15 December 2026 bidding dates, and a 118-share minimum lot](screenshots/iprospecta-offer-terms.jpg)
+![Atomberg IPO report with navigation, bidding dates, price band, lot size, and financial summary](screenshots/iprospecta-report.jpg)
 
 *Live [Atomberg report](https://ipo.tanish.digital/reports/atomberg-technologies/), captured on 12 December 2026. The price band, minimum lot, and bidding dates were checked against the [NSE issue page](https://www.nseindia.in/market-data/issue-information?series=Equity&symbol=ATOMBERG&type=Active) and the [SEBI-hosted RHP](https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796617177892.pdf). The ₹127 valuation input is the upper end of the band, not a final offer price.*
 
