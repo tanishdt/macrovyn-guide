@@ -1,6 +1,6 @@
 # MacroVyn: public user guide
 
-[Open MacroVyn](https://macrovyn.tanish.digital/) · [India dashboard](https://macrovyn.tanish.digital/india) · [Mutual Funds Radar](https://macrovyn.tanish.digital/india/mutual-funds) · [IPrOspecta IPO reports](https://ipo.tanish.digital/reports/) · [Charts](https://charts.macrovyn.tanish.digital/)
+[Open MacroVyn](https://macrovyn.tanish.digital/) · [India dashboard](https://macrovyn.tanish.digital/india) · [Mutual Funds Radar](https://macrovyn.tanish.digital/india/mutual-funds) · [Charts](https://charts.macrovyn.tanish.digital/)
 
 MacroVyn brings together global and Indian economic releases, market views, and historical research in one place. Use this guide to find the right dashboard, understand what its figures measure, and check the original release before citing a number.
 
@@ -53,58 +53,9 @@ These are period-specific estimates based on changes in reported holdings. A pos
 
 ## Indian IPOs: IPrOspecta
 
-1. Start with the [IPO tracker](https://ipo.tanish.digital/) to find an issue. Check offer dates, lot sizes, and prices with the issuers and exchanges before relying on them.
-2. Open the [report library](https://ipo.tanish.digital/reports/) and search by company. Read the offer terms and the underlying prospectus before comparing valuation or risk.
-3. Use the [IPO tools](https://ipo.tanish.digital/tools), [IPO calculator](https://ipo.tanish.digital/tools/calculator), or [grey-market premium calculator](https://ipo.tanish.digital/tools/gmp-calculator) for scenario arithmetic. GMP is unofficial and is not a listing-price forecast.
+Open the [IPO research reports library](https://ipo.tanish.digital/reports/). Search by company or sector, filter by Mainboard or SME, and sort by date or company name. Each report brings together the offer terms, financials, risks, and valuation. Check the prospectus and any later exchange notices before relying on a figure.
 
-![Atomberg IPO report with navigation, bidding dates, price band, lot size, and financial summary](screenshots/iprospecta-report.jpg)
-
-*Live [Atomberg report](https://ipo.tanish.digital/reports/atomberg-technologies/), captured on 12 December 2026. The price band, minimum lot, and bidding dates were checked against the [NSE issue page](https://www.nseindia.in/market-data/issue-information?series=Equity&symbol=ATOMBERG&type=Active) and the [SEBI-hosted RHP](https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796617177892.pdf). The ₹127 valuation input is the upper end of the band, not a final offer price.*
-
-<details>
-<summary>Direct links to the published IPO reports</summary>
-
-- [Advit Jewels Limited](https://ipo.tanish.digital/reports/advit-jewels-limited/)
-- [Ardee Industries Limited](https://ipo.tanish.digital/reports/ardee-industries-limited/)
-- [Atomberg Technologies Limited](https://ipo.tanish.digital/reports/atomberg-technologies/)
-- [Augmont Enterprises Limited](https://ipo.tanish.digital/reports/augmont-enterprises-limited/)
-- [BLS Polymers Limited](https://ipo.tanish.digital/reports/bls-polymers-limited/)
-- [Bonfiglioli Transmissions Limited](https://ipo.tanish.digital/reports/bonfiglioli-transmissions-limited/)
-- [Caliber Mining and Logistics Limited](https://ipo.tanish.digital/reports/caliber-mining-and-logistics-limited/)
-- [Dhoot Transmission Limited](https://ipo.tanish.digital/reports/dhoot-transmission-limited/)
-- [Encube Ethicals Limited](https://ipo.tanish.digital/reports/encube-ethicals-limited/)
-- [ESDS Software Solution Limited](https://ipo.tanish.digital/reports/esds-software-solution-limited/)
-- [Fusion CX Limited](https://ipo.tanish.digital/reports/fusion-cx-limited/)
-- [German Green Steel and Power Limited](https://ipo.tanish.digital/reports/german-green-steel-and-power-limited/)
-- [HD Fire Protect Limited](https://ipo.tanish.digital/reports/hd-fire-protect-limited/)
-- [Hero Motors](https://ipo.tanish.digital/reports/hero-motors/)
-- [Hexagon Nutrition Limited](https://ipo.tanish.digital/reports/hexagon-nutrition-limited/)
-- [Hy-Tech Engineers Limited](https://ipo.tanish.digital/reports/hy-tech-engineers-limited/)
-- [Jio Platforms Limited](https://ipo.tanish.digital/reports/jio-platforms-limited/)
-- [Knack Packaging Limited](https://ipo.tanish.digital/reports/knack-packaging-limited/)
-- [Kusumgar Limited](https://ipo.tanish.digital/reports/kusumgar-limited/)
-- [Lalbaba Engineering Limited](https://ipo.tanish.digital/reports/lalbaba-engineering/)
-- [Lalithaa Jewellery Mart Limited](https://ipo.tanish.digital/reports/lalithaa-jewellery-mart-limited/)
-- [Lumino Industries Limited](https://ipo.tanish.digital/reports/lumino-industries-limited/)
-- [Matangi Rubber Limited](https://ipo.tanish.digital/reports/matangi-rubber-limited/)
-- [Milky Mist Dairy Food Limited](https://ipo.tanish.digital/reports/milky-mist-dairy-food-limited/)
-- [Molbio Diagnostics Limited](https://ipo.tanish.digital/reports/molbio-diagnostics-limited/)
-- [Moneyview Limited](https://ipo.tanish.digital/reports/moneyview-limited/)
-- [Monomark Engineering (India) Limited](https://ipo.tanish.digital/reports/monomark-engineering-india-limited/)
-- [Orient Cables (India) Limited](https://ipo.tanish.digital/reports/orient-cables-india-limited/)
-- [OYO / PRISM (Oravel Stays)](https://ipo.tanish.digital/reports/oyo/)
-- [Pranav Constructions Limited](https://ipo.tanish.digital/reports/pranav-constructions-limited/)
-- [Rentomojo Limited](https://ipo.tanish.digital/reports/rentomojo-limited/)
-- [SBI Funds Management Limited](https://ipo.tanish.digital/reports/sbi-funds-management-limited/)
-- [Shiprocket Limited](https://ipo.tanish.digital/reports/shiprocket-limited/)
-- [Symbiotec Pharmalab Limited](https://ipo.tanish.digital/reports/symbiotec-pharmalab-limited/)
-- [Tempsens Instruments (India) Limited](https://ipo.tanish.digital/reports/tempsens-instruments-india-limited/)
-- [Tonbo Imaging India Limited](https://ipo.tanish.digital/reports/tonbo-imaging-india-limited/)
-- [Zepto / Kiranakart Technologies](https://ipo.tanish.digital/reports/zepto-kiranakart-technologies-private-limited/)
-
-</details>
-
-The [IPO sitemap](https://ipo.tanish.digital/sitemap.xml) lists the published reports and supported pages. See [About IPrOspecta](https://ipo.tanish.digital/about), its [disclaimer](https://ipo.tanish.digital/disclaimer), and [privacy policy](https://ipo.tanish.digital/privacy).
+![IPrOspecta IPO reports library showing search, board and sector filters, sorting, and report cards](screenshots/ipo-reports-library.jpg)
 
 ## Sources, dates, and interpretation
 
